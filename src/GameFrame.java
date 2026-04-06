@@ -1,8 +1,7 @@
-package src;
 /**
  * Snake Game Project
  * 
- * Original Tutorial: Bro Code - https://youtu.be/dfhmTyRTCSQ
+ * Original Tutorial: Bro Code - https://youtu.be/bI6e6qjJ8JQ
  * Modifications and new features implemented by Aland Abubakr
  * GitHub: https://github.com/Aland-Abubakr-Kurd
  * Features added:
